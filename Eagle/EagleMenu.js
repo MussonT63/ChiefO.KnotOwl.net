@@ -20,7 +20,7 @@ let linkSBEApp = document.createElement('a');
     linkSBEApp.textContent = 'Eagle App';
     document.body.appendChild(linkSBEApp);
 let linkLetters = document.createElement('a');
-    linkLetters.href = '/Eagle/Example_Time_Tracking.html';
+    linkLetters.href = 'https://michiganscouting.org/advancement/#eagle';
     linkLetters.textContent = 'Letters';
     document.body.appendChild(linkLetters);
 let linkChecklist = document.createElement('a');
