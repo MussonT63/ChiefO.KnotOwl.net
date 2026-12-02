@@ -5,7 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" type="text/css" href="/css/KnotOwl.css">
   <link rel="stylesheet" type="text/css" href="/css/menu.css">
-  <title>The Knot Owl's home</title>
+  <style>
+    table, th, td { border-collapse: collapse; border: 1px solid black; white-space: normal; }
+    table.none, td.none { border-collapse: collapse; border: 0px solid black; white-space: normal; }
+    th { white-space: nowrap; }
+    caption { font-weight: bold; font-size: 150%; }
+    caption.bottom { caption-side: bottom; font-size: 100%; }
+    li.none { list-style-type: none; }
+    ol { list-style-position: inside; padding: 0; }
+  </style>
+  <script type="text/javascript" src="DistrictData.js"></script>
+  <title>MBC Info</title>
 </head>
 <body>
   <header>
@@ -21,13 +31,42 @@
       </div>
       <div>
         <!-- Hamburger button using semantic HTML -->
+	<!--
+		!-->
         <script type="text/javascript" src="/js/menuContent.js"></script>
       </div>
     </nav>
   </header><!-- Content Start -->
-  <p><a href="/" class="nav-branding"><img src="/img/OwlKnotMasters.svg" class="fitOwl" alt="The Knot Owl with the Good Turn knot"></a></p><!-- Content End -->
+  <h3>Requirements: <a href="https://www.scouting.org/meritbadges/" target="_blank">Scouting.org/MeritBadges/</a><br> </h3>
+  <hr>
+  <h3><a href="Process">Become a MBC or manage the MBs you work with</a></h3>
+  <hr>
+  <br>
+  <table>
+    <caption>
+      Chief Okemos District - Merit Badge Counselor (MBC) list
+    </caption>
+    <tbody id="MBCtable">
+      <tr>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>
+          MBs Counseled - <a href="https://advancements.scouting.org/roster" target="_blank">Refer to Scoutbook for contact info</a>
+        </th>
+      </tr>
+    </tbody>
+    <caption class="bottom">
+      Note: To remain a MBC in MCC you must annually state your intent to continue by responding to the <a href="https://michiganscouting.org/mbc-renewal/" target="_blank">eMail sent to all MBCs</a> in early May...
+    </caption>
+  </table>
+  <p><a href="/" class="nav-branding"><img src="/img/OwlKnotMasters.svg" class="fitOwl" alt="The Knot Owl with the Good Turn knot"></a></p>
+    <script type="text/javascript" src="DistrictDataPresent.js"></script> 
+    <!-- Content End -->
   <script type="text/javascript" src="/js/menuFunction.js"></script> <!-- Load the menu Function -->
    
   <script type="text/javascript" src="/js/location.js"></script> <!-- display where this came from -->
 </body>
 </html>
+
+
+
