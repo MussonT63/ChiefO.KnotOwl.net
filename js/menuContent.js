@@ -20,6 +20,7 @@ document.write( "    </ul>" )
 document.write( "  </li>" )
 document.write( "  <li class='nav-item'> <a class='nav-link' href='/about.html'>About</a> </li>" )
 
+document.write( "  <li class='nav-item'> <a class='nav-link' href='/bits/Status/'>Migration Status</a> </li>" )
 document.write( "  <li class='nav-item'> <a class='nav-link' href='/bits/PlayingWithMenu/'>PlayingWithMenu</a> </li>" )
 
 document.write( "</ul>" )
