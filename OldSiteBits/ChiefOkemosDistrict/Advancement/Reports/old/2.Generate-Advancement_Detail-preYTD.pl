@@ -1,0 +1,90 @@
+#!perl -w 
+use strict;
+use warnings;
+
+my ( $HTMLheadder, $dtsName, $HTMLfooter, );
+dts(); # Set up Date junk
+# open(myHTMLoutput, ">StripYTD.html");
+open(myHTMLoutput, ">UnitData.html");
+
+HTMLheadder();
+ProcessTroops();
+ProcessPacks();
+# print myHTMLoutput "<p>$dtsName";
+HTMLfooter();
+
+sub ProcessTroops {
+    open (DataFile, "DetailedAdvancementReportScoutsBSA_Data.csv");
+    LINE: while (<DataFile>) { chomp;
+        next LINE if /:/; next LINE if /^\.\.$/; next LINE if /This/;
+        next LINE if /Pack/;
+        my @t = split(',');
+        $t[1] =~ s/"//g; # Strip quotes from unit name
+        $t[3] =~ s/_YTD//; $t[5] =~ s/_YTD//; $t[7] =~ s/_YTD//; $t[9] =~ s/_YTD//; $t[11] =~ s/_YTD//; # strip "_YTD"
+        $t[13] =~ s/_YTD//; $t[15] =~ s/_YTD//; $t[17] =~ s/_YTD//; $t[19] =~ s/_YTD//; $t[21] =~ s/_YTD//; # strip "_YTD"
+        $t[22] =~ s/_Total//; # a little wording edit
+        print myHTMLoutput "    <tr><td>$t[1]\t<td>$t[3]\t<td>$t[5]\t<td>$t[7]\t<td>$t[9]\t<td>$t[11]\t<td>$t[13]\t<td>$t[15]\t<td>$t[17]\t<td>$t[19]\t<td>$t[21]\t<td>$t[22]\n";
+    }
+    print myHTMLoutput "  </table><br>";
+}
+
+sub ProcessPacks {
+    print myHTMLoutput "<table>\n";
+    open (DataFile, "DetailedAdvancementReportCubScout_Data.csv");
+    LINE: while (<DataFile>) { chomp;
+        next LINE if /:/; next LINE if /^\.\.$/; next LINE if /This/;
+        next LINE if /Troop/;
+        my @t = split(',');
+        $t[1] =~ s/"//g; # Strip quotes from unit name
+        $t[3] =~ s/_YTD//; $t[5] =~ s/_YTD//; $t[7] =~ s/_YTD//; $t[9] =~ s/_YTD//; # strip "_YTD"
+        $t[11] =~ s/_YTD//; $t[13] =~ s/_YTD//; $t[15] =~ s/_YTD//; $t[17] =~ s/_YTD//; # strip "_YTD"
+        $t[18] =~ s/_Total//; # a little wording edit
+        print myHTMLoutput "    <tr><td>$t[1]\t<td>$t[3]\t<td>$t[5]\t<td>$t[7]\t<td>$t[9]\t<td>$t[11]\t<td>$t[13]\t<td>$t[15]\t<td>$t[17]\t<td>$t[18]\n";
+    }
+    print myHTMLoutput "  </table>\n";
+}
+
+
+sub HTMLheadder {
+    $HTMLheadder = <<"END";
+<!DOCTYPE html>
+<html>
+<head>
+  <!meta http-equiv=refresh content=3;>
+  <link rel="stylesheet" href="/ChiefOkemosDistrict/Advancement/coda.css">
+  <title></title>
+  <style>
+    table { overflow: hidden; }
+    table, th, td { border-collapse: collapse; border: 1px solid black; text-align: center; white-space: nowrap; position: relative; }
+    th, td { padding-left: 4px; padding-right: 4px; }
+    center { font-weight: bold; }
+    tr:first-child { background-color: lightgrey; }
+    td:hover::before, td:hover::after  { background-color: lightgreen; content: ""; position: absolute; }
+    /*Row*/
+    td:hover::before { height: 100%;    left: -5000px; top: 0;      width: 10000px; z-index: -2; }
+    /*Column*/
+    td:hover::after  { height: 10000px; left: 0;       top: -5000px; width: 100%;   z-index: -1; }
+  </style>
+</head>
+<body>
+  <script language="JavaScript" type="text/javascript" src="/ChiefOkemosDistrict/Advancement/menu.js"></script>
+  <center> Year To Date </center>
+  <table>
+END
+    print myHTMLoutput $HTMLheadder;
+}
+
+sub HTMLfooter {
+    $HTMLfooter = <<"END";
+  <script language="JavaScript" type="text/javascript" src="/ChiefOkemosDistrict/Advancement/footer.js"></script>
+</body>
+</html>
+END
+    print myHTMLoutput $HTMLfooter;
+}
+
+
+sub dts { #Sec=$T[0],M=1,H=2, mDay=3,Mon=4,Yr=5, wDay=6,yDay=7, isDST=8
+    my (@T)=localtime; ++$T[4]; $T[5]+=1900;
+    $dtsName = qq[$T[5]/$T[4]/$T[3]-$T[2]:$T[1]:$T[0]];
+}
