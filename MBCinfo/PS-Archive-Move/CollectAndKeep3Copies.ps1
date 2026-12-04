@@ -1,0 +1,29 @@
+$filename = "CSVdata"
+$filename = "CouncilMeritBadgeCounselorListing"
+$CSVfilename = "$filename.csv"
+$CSVfilenameOld1 = "$filename.old1.txt"
+$CSVfilenameOld2 = "$filename.old2.txt"
+$DownloadPath = ".\dl"
+$DownloadPath = "$env:USERPROFILE\Downloads"
+$Source = "$DownloadPath\$CSVfilename"
+
+if (Test-Path -Path "$Source" -PathType Leaf) { # if exist
+	if (Test-Path -Path ".\$CSVfilename" -PathType Leaf) { # if exist
+		if (Test-Path -Path ".\$CSVfilenameOld1" -PathType Leaf) { # if exist
+			if (Test-Path -Path ".\$CSVfilenameOld2" -PathType Leaf) { # if exist
+				Write-Host "File exists, delete it       : .\$CSVfilenameOld2"
+				Remove-Item -Path "$CSVfilenameOld2" -Force -ErrorAction SilentlyContinue
+			} else { Write-Host "File does not exist, proceed : .\$CSVfilenameOld2" }
+			Write-Host "File exists, rename to old2  : .\$CSVfilenameOld1"
+			Rename-Item ".\$CSVfilenameOld1" "$CSVfilenameOld2"
+		} else { Write-Host "File does not exist, proceed : .\$CSVfilenameOld1" }
+		Write-Host "File exists, rename to old1  : .\$CSVfilename"
+		Rename-Item ".\$CSVfilename" "$CSVfilenameOld1"
+	} else { Write-Host "File does not exist, proceed : .\$CSVfilename" }
+	Write-Host "File exists, collect it      : $Source"
+	Move-Item -Path "$Source" -Destination "."
+} else { Write-Host "File does not exist, figure out why! : $Source" }
+
+timeout /t 3
+if (-not (Test-Path -Path $Source -PathType Leaf)) { Copy-Item -Path ".\$CSVfilename" -Destination "$Source" } # put it back for testing
+
