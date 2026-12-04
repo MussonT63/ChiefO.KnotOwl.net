@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="generator" content="HTML Tidy for HTML5 for Windows version 5.6.0">
+  <link rel="stylesheet" href="/ChiefOkemosDistrict/Advancement/coda.css">
+  <style>
+    table, th, td { border-collapse: collapse; border: 1px solid black; white-space: normal; }
+    caption { font-weight: bold; font-size: 150%; }
+    caption.bottom { caption-side: bottom; font-size: 100%; }
+  </style>
+  <script language="JavaScript" type="text/javascript" src="CouncilMeritBadgeCounselorListing.js"></script>
+  <title></title>
+</head>
+<body>
+  <script language="JavaScript" type="text/javascript" src="/ChiefOkemosDistrict/Advancement/menu.js"></script>
+  <h3>Merit Badge requirements can be found at <a href=https://www.scouting.org/meritbadges/ target=_blank>Scouting.org/MeritBadges/</a></h3>
+  <table>
+    <caption>
+      Chief Okemos District Merit Badge Counselor list
+    </caption>
+    <tbody id="MBCtable">
+      <tr>
+        <th nowrap>First Name</th>
+        <th nowrap>Last Name</th>
+        <th nowrap colspan="6">MBs Counseled - 
+      <a href="https://scoutbook.scouting.org/mobile/" target="_blank">Refer to Scoutbook for contact info</a>
+	</th>
+      </tr>
+    </tbody>
+  <caption class=bottom>Note: To remain a MBC in MCC you must annually state your intent to continue by responding to the
+	  <a href="https://michiganscouting.org/mbc-renewal/">eMail sent to all MBCs</a> in early May...
+  </caption>
+  </table>
+  <script language="JavaScript" type="text/javascript" src="/ChiefOkemosDistrict/Advancement/footer.js"></script>
+  <script type="text/javascript">
+  // New code
+  let table = document.getElementById('MBCtable');
+  let row, cell;
+
+  // for each data line
+  for (let i = 0; i < MBCs.length; i++) {
+    // create a row
+    row = document.createElement('tr');
+
+    // create a fn cell and add it to the row
+    cell = document.createElement('td');
+    cell.innerHTML = MBCs[i][0];
+    row.appendChild(cell);
+
+    // create a ln cell and add it to the row
+    cell = document.createElement('td');
+    cell.innerHTML = MBCs[i][1];
+    row.appendChild(cell);
+
+    // create a eMail cell and add it to the row
+    cell = document.createElement('td');
+    cell.innerHTML = MBCs[i][2];
+    row.appendChild(cell);
+
+    // create a MBCs cell and add it to the row
+    cell = document.createElement('td');
+    cell.innerHTML = MBCs[i][3];
+    row.appendChild(cell);
+
+    // create a MBCs cell and add it to the row
+    cell = document.createElement('td');
+    cell.innerHTML = MBCs[i][4];
+    row.appendChild(cell);
+
+    // create a MBCs cell and add it to the row
+    cell = document.createElement('td');
+    cell.innerHTML = MBCs[i][5];
+    row.appendChild(cell);
+
+    // add the row to the table
+    table.appendChild(row);
+  }
+  </script> 
+  <script language="JavaScript" type="text/javascript" src="zMBClist.js"></script>
+</body>
+</html>

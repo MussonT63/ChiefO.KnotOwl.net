@@ -1,0 +1,8 @@
+
+set filename=CouncilMeritBadgeCounselorListing
+
+grep -E -v "Crossroads|Yes|Report|Organization|From|authorized|firstname|\.\." %filename%.csv | cut -d ',' -f2,3,14- > %filename%.tmp
+						@echo const MBCs = [ > %filename%.js
+for /f "delims=" %%i in (%filename%.tmp) do	@echo [%%i], >> %filename%.js
+						@echo ] >> %filename%.js
+rm %filename%.tmp

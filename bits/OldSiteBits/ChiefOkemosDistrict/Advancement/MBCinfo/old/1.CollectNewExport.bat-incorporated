@@ -1,0 +1,16 @@
+@set filename=CouncilMeritBadgeCounselorListing
+
+@set CSV=%filename%.csv
+@set Source=%UserProfile%\Downloads\%CSV%
+@if exist %Source% (
+    @if exist %CSV%.oldest ( del %CSV%.oldest )
+    @if exist %CSV%.old ( ren %CSV%.old %CSV%.oldest )
+    @if exist %CSV% ( ren %CSV% %CSV%.old )
+    move %Source% .
+)
+pause
+
+::@dir /b %Source%
+
+
+
