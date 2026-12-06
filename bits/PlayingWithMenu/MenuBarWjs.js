@@ -61,8 +61,7 @@ function olwsAdvancementMenu() {
   let menuHomeLink = document.createElement("a");		//          <a class="nav-link" href="/">Home
       menuHomeLink.setAttribute( "class","nav-link");
       menuHomeLink.setAttribute( "href","/");			// Home
-
-  let menuHomeLinkText = document.createTextNode("Home");	// and give it some content
+  let menuHomeLinkText = document.createTextNode("Home");	// give it some content
 	
   menuHomeLink.appendChild(menuHomeLinkText);
   menuHome.appendChild(menuHomeLink);
@@ -73,7 +72,7 @@ function olwsAdvancementMenu() {
       menuAdvancement.setAttribute( "class","nav-item");
       menuAdvancement.setAttribute( "onclick","mySubMenu(1)"); // Advancement
 
-  let menuAdvancementText = document.createTextNode("Advancement");	// and give it some content
+  let menuAdvancementText = document.createTextNode("Advancement");	// give it some content
 
   menuAdvancement.appendChild(menuAdvancementText);
   menuList.appendChild(menuAdvancement);
@@ -179,12 +178,10 @@ function olwsAdvancementMenu() {
 
   let domMenu = document.getElementById("Menu");		// add the newly created element and its content into the DOM
   document.body.insertBefore(Header, domMenu);			// add the newly created element and its content into the DOM
-} olwsAdvancementMenu(); // run the olwsAdvancementMenu function created above
+}
+olwsAdvancementMenu(); // run the olwsAdvancementMenu function created above
 
-
-document.write( "<br><hr><br>" )
-
-
+document.write( "<hr style='border: none; height: 6px; background-color: red;' ><br>" )
 
 /*
 document.write( "  <header>" )
