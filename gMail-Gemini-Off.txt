@@ -1,0 +1,44 @@
+Tyler Wise
+ ·
+Sunday, December 6, 2026 at 12:20 PM
+ ·
+
+Author
+What Changed
+Google calls them “smart features”. The name is the trick. They give Gemini permission to scan your inbox, your attachments and your Google Docs so it can “personalize” your experience.
+Personalize means: learn from your personal info, build a profile, feed it into the AI. Your salary from the pay stub. Your diagnosis from the lab results PDF. The lease, the divorce papers, the password reset emails.
+It’s on by default for every Gmail account. Nobody got a popup.￼
+Reply
+Tyler Wise
+ ·
+Sunday, December 6, 2026 at 12:20 PM
+ ·
+
+Author
+1/ Turn Off The First Switch
+This has to be done on a computer. The Gmail app hides it.
+Go to: Gmail in a web browser → gear icon (top right) → See all settings → General tab → scroll to “Smart features and personalization” → untick → Reload
+That stops Gmail itself from scanning. Now the second one.￼
+Reply
+Tyler Wise
+ ·
+Sunday, December 6, 2026 at 12:20 PM
+ ·
+
+Author
+2/ Turn Off The Second Switch
+Same page, further down. This one covers the rest of Google: Docs, Drive, Calendar, Maps, Assistant.
+Go to: still in Settings → General → scroll to “Google Workspace smart features” → Manage Workspace smart feature settings → untick both boxes (“Smart features in Google Workspace” and “Smart features in other Google products”) → Save
+Then: scroll to the bottom → Save Changes. If you skip that, nothing changed.￼
+Reply
+Tyler Wise
+ ·
+Sunday, December 6, 2026 at 12:20 PM
+ ·
+
+Author
+3/ Check Gemini Isn’t Keeping What It Already Read
+Switching off future scanning doesn’t delete what it already learned.
+Go to: Google app → tap your profile photo → Manage your Google Account → Data & privacy → scroll to “Gemini Apps Activity” → Turn off → and delete activity → All time
+Then: same page → “Connected apps” → turn off Gmail, Drive and Calendar if Gemini is still allowed to read them.
+Send this to anyone with a Gmail. That’s everyone.￼

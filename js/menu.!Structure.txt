@@ -1,0 +1,24 @@
+New Way:
+	/js/menu.!Structure.js
+		This file describing what all the other files are for
+	/js/menu.Bar.js
+		Will contain the entire menu bar including everything in
+		<header>
+			<div> Left img
+			<div> center call to pageTitel.js to bring in local page Title
+			<div> right Hamburger button
+				menuContent.js <li> bits the Hamburger button presents
+				menuFunction code!
+	./menu.Bar.Local.js
+		Local Add-on menu (for the Eagle & Laurel pages)
+	/js/UnderConstruction.js
+		The note for Under Construction
+
+/bits/PlayingWithMenu/MenuBar.js < start of doing it the above way
+
+---------------------------------------------------------------
+
+Initial way:
+	/js/menuContent.html
+	/js/menuContent.js
+	/js/menuFunction.js

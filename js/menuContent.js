@@ -19,7 +19,7 @@ document.write( "      <li class=sub-item> <a class='nav-link' href='/Calendar/'
 document.write( "      <li class=sub-item> <a class='nav-link' href='/FAQ/'>FAQ</a> </li>" )
 document.write( "    </ul>" )
 document.write( "  </li>" )
-document.write( "  <li class='nav-item'> <a class='nav-link' href='/about.html'>About</a> </li>" )
+document.write( "  <li class='nav-item'> <a class='nav-link' href='/about/'>About</a> </li>" )
 
 document.write( "  <li class='nav-item'> <a class='nav-link' href='/bits/Status/'>Migration Status</a> </li>" )
 document.write( "  <li class='nav-item'> <a class='nav-link' href='/bits/PlayingWithMenu/'>PlayingWithMenu</a> </li>" )
