@@ -8,7 +8,7 @@ $CSVfiles = @(
 )
 
 foreach ($CSVfile in $CSVfiles) {
-    Write-Output "Processing : $CSVfile.csv"
+    Write-Output "                  Processing : $CSVfile.csv"
     $filename = "$CSVfile"
     $CSVfilename = "$filename.csv"
     $CSVfilenameOld1 = "$filename.old1.txt"
