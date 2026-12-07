@@ -1,7 +1,7 @@
 document.write( "  <header>" )
 document.write( "    <nav class='navbar'>" )
 document.write( "      <div> <!-- Site Logo -->" )
-document.write( "        <a href='.' class='nav-branding'><img alt='Wood Badge Owl' width='35' src='/img/OwlWoodBadgePatrol.svg'></a>" )
+document.write( "        <a href='/' class='nav-branding'><img alt='Wood Badge Owl' width='35' src='/img/OwlWoodBadgePatrol.svg'></a>" )
 document.write( "      </div>" )
 document.write( "      <div> <!-- Page title (pulled in from file in local dir) -->" )
 document.write( "        <h2 id='siteTitle'>" )
