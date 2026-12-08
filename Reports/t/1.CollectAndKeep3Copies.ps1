@@ -34,6 +34,7 @@ foreach ($CSVfile in $CSVfiles) {
     } else { Write-Host "File does not exist, figure out why! : $Source" }
 
     # timeout /t 3
+    # Set up for testing (ie create (or put back) the files...)
     if (-not (Test-Path -Path ".\$CSVfilename" -PathType Leaf)) { New-Item -Path  ".\$CSVfilename" -ItemType File | Out-Null } # create it if it doesn't exist
     if (-not (Test-Path -Path $Source          -PathType Leaf)) { Copy-Item -Path ".\$CSVfilename" -Destination "$Source" } # put it back for testing
 
