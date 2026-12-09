@@ -1,1 +1,1 @@
-document.getElementById('siteTitle').innerHTML = "Chief Okemos Reports"; 
+document.getElementById('siteTitle').innerHTML = "Chief Okemos Advancement Reports"; 

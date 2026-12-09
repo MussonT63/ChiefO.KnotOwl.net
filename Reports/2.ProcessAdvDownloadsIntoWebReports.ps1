@@ -4,11 +4,12 @@
 ################################################################################
 # ToDo:
 # 	Get the YTD Report date for each of the *sDR files for index.html
+# 	Build CommitteeReport.html file
+# 	ErrorChecking: Don't build the output data files if we can't get the DL files!
 ################################################################################
 
 # Define the my.Scouting file downloads
-# $DownloadPath = ".\dl" 
-$DownloadPath = "$env:USERPROFILE\Downloads"
+$DownloadPath = "$env:USERPROFILE\Downloads" # $DownloadPath = ".\dl" # for Testing...
 $CsDR = 'DetailedAdvancementReportCubScout_Data'            # CubScoutDataReport
 $CsDT = 'DetailedAdvancementReportCubScout_DistrictTotals'  # CubScoutDistrictTotals
 $BsDR = 'DetailedAdvancementReportScoutsBSA_Data'           # BoyScoutDataReport
@@ -50,7 +51,7 @@ foreach ($CSVfile in $CSVfiles) {
 }
 
 # Section 2
-# Generate Advancement Summary js data file for the Reports index.html in ( "Advancement_Summary_YTDdata.js" )
+# Generate Advancement Summary js data file for the Reports DetailedAdvancementReport_Summary.html in ( "Advancement_Summary_YTDdata.js" )
 $OutputDataFile_Summary = "Advancement_Summary_YTDdata.js"
 
 'const YTD = [' | Out-File -FilePath $OutputDataFile_Summary # First line
@@ -77,9 +78,18 @@ $VsDT_bits = Get-Content -Path "$VsDT.csv" | Select-Object -Skip 9 | ConvertFrom
 
 "]" | Out-File -Append -FilePath $OutputDataFile_Summary
 
+# Build the District Committee Report data file
+$OutputDataFile_CommitteeSummary = "CommitteeReport-Advancement_Summary_YTDdata.js"
+'const YTD = [' | Out-File -FilePath $OutputDataFile_CommitteeSummary # First line
+"  `"$ReportDate - YTD`"," | Out-File -Append -FilePath $OutputDataFile_CommitteeSummary
+"  `"{0}`"," -f $CsDT_bits.ranksytd | Out-File -Append -FilePath $OutputDataFile_CommitteeSummary
+"  `"{0}`", `"{1}`", `"{2}`"," -f $BsDT_bits.totalytd, $BsDT_bits.meritbadgesytd, $BsDT_bits.eagleytd | Out-File -Append -FilePath $OutputDataFile_CommitteeSummary
+"  `"{0}`"" -f $VsDT_bits.totalytd | Out-File -Append -FilePath $OutputDataFile_CommitteeSummary
+"]" | Out-File -Append -FilePath $OutputDataFile_CommitteeSummary
+
 # Section 3
 # Generate the Unit Data report with each unit's info
-$OutputDataFile_UnitData = "UnitData.html"
+$OutputDataFile_UnitData = "DetailedAdvancementReport.html"
 
 # Get the Date of the exported data - this will be the <caption> of the associated table
 $CSReportDate = (((Select-String -Path "$CsDR.csv" -Pattern "Date Report Generated:").ToString()).split(":")[4]).Replace(' ', '')
