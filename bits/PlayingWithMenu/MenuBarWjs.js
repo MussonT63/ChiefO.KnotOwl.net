@@ -13,7 +13,7 @@ function olwsAdvancementMenu() {
       logoImg.setAttribute("width","35");
       logoImg.setAttribute("src","/img/OwlWoodBadgePatrol.svg"); //        </img> not needed...
 
-  logoLink.appendChild(logoImg);				//      </a>
+  logoLink.appendChild(logoImg); // This is defining what is in what...	//      </a> --- This is NOT the A close!
   logoDiv.appendChild(logoLink);				//    </div>
   Nav.appendChild(logoDiv);					//  </nav> appending a first div to nav
 

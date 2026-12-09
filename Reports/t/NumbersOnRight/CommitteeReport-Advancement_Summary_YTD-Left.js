@@ -1,18 +1,18 @@
 <!-- hide script from old browsers
 
-let table = document.getElementById('CommitteeLeft');
-let row, cell;
+let tableL = document.getElementById('CommitteeLeft');
+let rowL, cellL;
 for ( let i = 0; i < YTD.length; i++ ) { // for each value in the data file
 	if ( i == 0 ) {			 // first json data element = date for "YTD"
 		let th=document.createElement('th');
 		th.innerHTML = YTD[i];
-		table.children[0].children[i].insertBefore(th, table.children[0].children[i].children[0]);
+		tableL.children[0].children[i].insertBefore(th, tableL.children[0].children[i].children[0]);
 	} else { // All the json data elements
-		row = table.children[0].children[i];
-		cell = document.createElement('th');
-		cell.innerHTML = YTD[i];
-		row.appendChild(cell);
-		row.insertBefore(cell, row.children[0]);
+		rowL = tableL.children[0].children[i];
+		cellL = document.createElement('th');
+		cellL.innerHTML = YTD[i];
+		rowL.appendChild(cellL);
+		rowL.insertBefore(cellL, rowL.children[0]);
 	}
 }
 
