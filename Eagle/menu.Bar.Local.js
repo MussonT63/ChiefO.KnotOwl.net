@@ -22,6 +22,7 @@ let linkSBEApp = document.createElement('a');
 let linkLetters = document.createElement('a');
     linkLetters.href = 'https://michiganscouting.org/advancement/#eagle';
     linkLetters.textContent = 'Letters';
+    linkLetters.target = '_blank';                   // Optional: Open link in a new tab safely
     document.body.appendChild(linkLetters);
 let linkChecklist = document.createElement('a');
     linkChecklist.href = '/Eagle/InboundChecklist.html';
