@@ -46,8 +46,8 @@ foreach ($CSVfile in $CSVfiles) {
 
 		# timeout /t 3
 		# Set up for testing (ie create (or put back) the files...)
-		# if (-not (Test-Path -Path ".\$CSVfilename" -PathType Leaf)) { New-Item -Path  ".\$CSVfilename" -ItemType File | Out-Null } # create it if it doesn't exist
-		# if (-not (Test-Path -Path $Source          -PathType Leaf)) { Copy-Item -Path ".\$CSVfilename" -Destination "$Source" } # put it back for testing
+		if (-not (Test-Path -Path ".\$CSVfilename" -PathType Leaf)) { New-Item -Path  ".\$CSVfilename" -ItemType File | Out-Null } # create it if it doesn't exist
+		if (-not (Test-Path -Path $Source          -PathType Leaf)) { Copy-Item -Path ".\$CSVfilename" -Destination "$Source" } # put it back for testing
 }
 
 # Section 2
@@ -101,7 +101,8 @@ $htmlTop = @"
 <!DOCTYPE html>
 <html>
 <head>
-  <meta http-equiv=refresh content=3;>
+  <link rel="stylesheet" type="text/css" href="/css/KnotOwl.css">
+  <link rel="stylesheet" type="text/css" href="/css/menu.css">
   <style>
     table { overflow: hidden; }
     table, th, td { border-collapse: collapse; border: 1px solid black; text-align: center; white-space: nowrap; position: relative; }
@@ -118,6 +119,7 @@ $htmlTop = @"
   <title>Unit Specific Data</title>
 </head>
 <body>
+  <script type="text/javascript" src="/js/menu.Bar.js"></script>
 "@
 
 "$htmlTop" | Out-File -FilePath $OutputDataFile_UnitData
@@ -163,6 +165,7 @@ Get-Content -Path "$VsDR.csv" | Select-Object -Skip 9 | ConvertFrom-Csv | ForEac
 "  </table> " | Out-File -Append -FilePath $OutputDataFile_UnitData
 # Venturning Table end
 
+'  <script type="text/javascript" src="/js/site.Location.js"></script> <!-- display where this came from -->' | Out-File -Append -FilePath $OutputDataFile_UnitData
 "</body>`n</html>" | Out-File -Append -FilePath $OutputDataFile_UnitData
 
 ################################################################################
