@@ -1,14 +1,14 @@
 // define the links
 let linkMBClist = document.createElement('a');
-    linkMBClist.href = '.';
+    linkMBClist.href = './';
     linkMBClist.textContent = 'MBC list';
     document.body.appendChild(linkMBClist);
 let linkBecomeMBC = document.createElement('a');
-    linkBecomeMBC.href = 'HowToBecomeMBC.html';
+    linkBecomeMBC.href = './HowToBecomeMBC.html';
     linkBecomeMBC.textContent = 'Become a MBC';
     document.body.appendChild(linkBecomeMBC);
 let linkCheckStatus = document.createElement('a');
-    linkCheckStatus.href = 'HowToCheckYourMBCStatus.html';
+    linkCheckStatus.href = './HowToCheckYourMBCStatus.html';
     linkCheckStatus.textContent = 'Check your MBC Status';
     document.body.appendChild(linkCheckStatus);
 let linkMBRequirements = document.createElement('a');
