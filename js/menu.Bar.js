@@ -25,7 +25,7 @@ document.write( "          </li>" )
 document.write( "          <li class='nav-item' onclick='mySubMenu(2)'>Chief Okemos" )
 document.write( "            <ul id='sub-menu-2' class='sub-menu'>" )
 document.write( "              <li class=sub-item> <a class='nav-link' href='/Reports/'>Reports</a> </li>" )
-document.write( "              <li class=sub-item> <a class='nav-link' href='/Laurels/EagleGallery'>Laurels</a> </li>" )
+document.write( "              <li class=sub-item> <a class='nav-link' href='/Laurels/'>Laurels</a> </li>" )
 document.write( "              <li class=sub-item> <a class='nav-link' href='/Calendar/'>Calendar</a> </li>" )
 document.write( "              <li class=sub-item> <a class='nav-link' href='/FAQ/'>FAQ</a> </li>" )
 document.write( "            </ul>" )
@@ -39,8 +39,8 @@ document.write( "        </ul>" )
 document.write( "      </div>" )
 document.write( "      <script type='text/javascript' src='./menu.Bar.Local.js'></script>" ) // if exist
 document.write( "    </nav>" )
+document.write( "    <script type='text/javascript' src='/js/under.Construction.js'></script>" ) // if exist
 document.write( "  </header>" )
-document.write( "  <script type='text/javascript' src='/js/under.Construction.js'></script>" ) // if exist
 //document.write( "  <meta http-equiv=refresh content=3;>" )
 
 document.write( "<script type='text/javascript' src='/js/menuFunction.js'></script>" )

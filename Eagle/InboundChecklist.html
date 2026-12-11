@@ -1,24 +1,18 @@
 <!DOCTYPE html>
 <html>
 <head>
-	<meta http-equiv=refresh content=3;>
   <meta name="generator" content="HTML Tidy for HTML5 for Windows version 5.6.0">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<!--
-  <link rel="stylesheet" href="/ChiefOkemosDistrict/Advancement/coda.css">
-		!-->
   <link rel="stylesheet" type="text/css" href="/css/KnotOwl.css">
   <link rel="stylesheet" type="text/css" href="/css/menu.css">
+  <link rel="stylesheet" type="text/css" href="/css/coda.css">
   <style>
     table, th, td { border: 1px solid black; }
   </style>
   <title></title>
 </head>
 <body>
-  <script type="text/javascript" src="/js/menu.Bar.js"></script>
-	<!--
-  <script language="JavaScript" type="text/javascript" src="/ChiefOkemosDistrict/Advancement/menu.js"></script>
-		!-->
+  <script type="text/javascript" src="/js/menu.Bar.js"></script> 
   <table class="outer">
     <caption>
       <b>What documents are reviewed at an Eagle Board of Review</b>
@@ -32,11 +26,12 @@
           <tr>
             <th>All</th>
             <th>Document</th>
-            <th>Signatures</th>
+            <th>Required Signatures</th>
           </tr>
           <tr>
             <td><input type="checkbox" name="Package-Proposal"></td>
-	    <td>Approved<br>Project Proposal (5 signatures)</td>
+            <td>Project Proposal (5 signatures)<br>
+            &nbsp; Approved</td>
             <td><input type="checkbox">Candidate's Promise<br>
             <input type="checkbox">Unit Leader<br>
             <input type="checkbox">Unit Committee<br>
@@ -46,24 +41,35 @@
           <tr>
             <td><input type="checkbox" name="Package-Fundraising"><br>
             <input type="checkbox" name="Package-Fundraising">N/A</td>
-	    <td>Approved<br>Project Fundraising App (3 signatures)</td>
+            <td>Project Fundraising App (3 signatures)<br>
+            &nbsp; Approved</td>
             <td><input type="checkbox">Unit Leader<br>
             <input type="checkbox">Beneficiary<br>
             <input type="checkbox">Council or District</td>
           </tr>
           <tr>
+            <td><input type="checkbox" name="Package-Plan"></td>
+            <td>Project Plan (1 signature)<br>
+            &nbsp; Approved</td>
+            <td><input type="checkbox">Candidate's Promise<br>
+            <input type="checkbox">Unit Leader<br>
+            <input type="checkbox">Beneficiary</td>
+          </tr>
+          <tr>
             <td><input type="checkbox" name="Package-Report"></td>
-	    <td>Approved<br>Project Report (3 signatures)</td>
+            <td>Project Report (3 signatures)<br>
+            &nbsp; Approved</td>
             <td><input type="checkbox">Unit Leader<br>
             <input type="checkbox">Beneficiary</td>
           </tr>
           <tr>
             <td><input type="checkbox" name="Package-App"></td>
-	    <td><b class=red>Verified</b><br>Rank Application (4 signatures)</td>
+            <td>Rank Application (4 signatures)<br>
+            &nbsp; <b class="red">Verified</b></td>
             <td><input type="checkbox">Applicant<br>
             <input type="checkbox">Unit Leader<br>
             <input type="checkbox">Committee Chair<br>
-	    <input type="checkbox"><b class=red>Council Verification</b></td>
+            <input type="checkbox"><b class="red">Council Verification</b></td>
           </tr>
           <tr>
             <td><input type="checkbox" name="Package-Statement"></td>
@@ -72,24 +78,16 @@
           <tr>
             <td><input type="checkbox" name="Package-letters"></td>
             <td>Letters of Recommendation</td>
-            <td><input type="checkbox">Parents/Guardians<br>
-		    <input type="checkbox">Religious<br>
-		    <input type="checkbox">Educational<br>
-		    <input type="checkbox">Employer (if any)<br>
-		    <input type="checkbox">Other #1<br>
-		    <input type="checkbox">Other #2<br>
-	    </td>
+            <td><input type="checkbox">Reference #1<br>
+            <input type="checkbox">Reference #2<br>
+            <input type="checkbox">Reference #3<br>
+            <input type="checkbox">Reference #4<br></td>
           </tr>
         </table>
       </td>
     </tr>
   </table>
-	<!--
-  <script language="JavaScript" type="text/javascript" src="/ChiefOkemosDistrict/Advancement/footer.js"></script> 
-		!-->
   <script>
-
-
 
   (function() {
     let table = document.getElementById('signatures');
@@ -165,7 +163,7 @@
     }
 
   })();
-  </script>
+  </script> 
   <script type="text/javascript" src="/js/site.Location.js"></script> <!-- display where this came from -->
 </body>
 </html>

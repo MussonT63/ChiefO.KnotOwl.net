@@ -28,15 +28,15 @@ let linkChecklist = document.createElement('a');
     linkChecklist.href = '/Eagle/InboundChecklist.html';
     linkChecklist.textContent = 'Checklist';
     document.body.appendChild(linkChecklist);
-let linkLaurels = document.createElement('a');
-    linkLaurels.href = '/Laurels/EagleGallery';
-    linkLaurels.textContent = 'Laurels';
-    document.body.appendChild(linkLaurels);
+let linkEagle = document.createElement('a');
+    linkEagle.href = '/Laurels/';
+    linkEagle.textContent = 'Gallery';
+    document.body.appendChild(linkEagle);
 
 // wrap the links in a centered 'p' element
 let p = document.createElement("p");              // 1. Create the <p> element
     p.setAttribute("style","text-align:center;font-size:20px;"); // center the p stuff
-    p.append(linkCandidate, ' || ', linkUnit, ' || ', linkContacts, ' || ', linkTime, ' || ', linkSBEApp, ' || ', linkLetters, ' || ', linkChecklist, ' || ', linkLaurels);
+    p.append(linkCandidate, ' || ', linkUnit, ' || ', linkContacts, ' || ', linkTime, ' || ', linkSBEApp, ' || ', linkLetters, ' || ', linkChecklist, ' || ', linkEagle);
     document.body.appendChild(p);                 // 2. Add it to the page (e.g., at the end of the <body>)
 
 // link.target = '_blank';                   // Optional: Open link in a new tab safely
