@@ -34,7 +34,7 @@ document.write( "          <li class='nav-item'> <a class='nav-link' href='/abou
 
 document.write( "          <li class='nav-item'> <a class='nav-link' href='/bits/Status/'>Migration Status</a> </li>" )
 document.write( "          <li class='nav-item'> <a class='nav-link' href='/bits/PlayingWithMenu/'>PlayingWithMenu</a> </li>" )
-
+document.write( "          <li class='nav-item'> <a class='nav-link' href='/js/z.Import.Test.1.html'>js Import</a> </li>" )
 document.write( "        </ul>" )
 document.write( "      </div>" )
 document.write( "      <script type='text/javascript' src='./menu.Bar.Local.js'></script>" ) // if exist
