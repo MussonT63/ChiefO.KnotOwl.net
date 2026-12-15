@@ -1,5 +1,5 @@
 <!-- hide script from old browsers
-  let table = document.getElementById('MBCtable');
+  let MBCtable = document.getElementById('MBCtable');
   let row, cell;
 
   for (let i = 0; i < MBCs.length; i++) { // for each data line
@@ -26,6 +26,6 @@
     row.appendChild(cell);
 
     // add the row to the table
-    table.appendChild(row);
+    MBCtable.appendChild(row);
   }
 // end hiding script from old browsers -->
