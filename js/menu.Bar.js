@@ -33,15 +33,12 @@ document.write( "          </li>" )
 document.write( "          <li class='nav-item'> <a class='nav-link' href='/about/'>About</a> </li>" )
 
 document.write( "          <li class='nav-item'> <a class='nav-link' href='/bits/Status/'>Migration Status</a> </li>" )
-document.write( "          <li class='nav-item'> <a class='nav-link' href='/bits/PlayingWithMenu/'>PlayingWithMenu</a> </li>" )
-document.write( "          <li class='nav-item'> <a class='nav-link' href='/js/z.Import.Test.1.html'>js Import</a> </li>" )
 document.write( "        </ul>" )
 document.write( "      </div>" )
 document.write( "      <script type='text/javascript' src='./menu.Bar.Local.js'></script>" ) // if exist
 document.write( "    </nav>" )
 document.write( "    <script type='text/javascript' src='/js/under.Construction.js'></script>" ) // if exist
 document.write( "  </header>" )
-//document.write( "  <meta http-equiv=refresh content=3;>" )
 
 document.write( "<script type='text/javascript' src='/js/menuFunction.js'></script>" )
 
