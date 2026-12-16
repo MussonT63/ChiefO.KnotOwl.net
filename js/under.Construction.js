@@ -9,7 +9,7 @@ let trUC = document.createElement("tr");
 
 let tdUC = document.createElement("td");       // Create the element
     tdUC.setAttribute("style"," text-align: center; color: red; font-size: 200%; padding: 0px 9px; "); // Style it
-    tdUC.append('Format Under Construction');         // Include the text
+    tdUC.append('Under Construction');         // Include the text
     //document.body.appendChild(tdUC);           // Add it to the page
     trUC.appendChild(tdUC);                      // make td a child of tr
 
