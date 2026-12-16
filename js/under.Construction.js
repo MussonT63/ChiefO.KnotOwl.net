@@ -25,6 +25,16 @@ let img3UC = document.createElement("img");    // Create the element
     tdUC.prepend(img1UC);      // How to use the same image instead of duplicating code
     tdUC.appendChild(img3UC);  // How to use the same image instead of duplicating code
 
+let progressUCp = document.createElement("progress"); // <progress  style="width: 50%;"></progress>
+    progressUCp.setAttribute("style","width: 100%; height: 9px; display: block; ");
+    progressUCp.setAttribute("value","60");
+    progressUCp.setAttribute("max","100");
+    tdUC.appendChild(progressUCp);  // How to use the same image instead of duplicating code
+
+let progressUC = document.createElement("progress"); // <progress  style="width: 50%;"></progress>
+    progressUC.setAttribute("style","width: 100%; height: 9px; display: block; ");
+    tdUC.appendChild(progressUC);  // How to use the same image instead of duplicating code
+
 /* // html in js new way
 document.write('  <table style="margin-left: auto; margin-right: auto; border-collapse: collapse; border: 2px solid red; white-space: nowrap;" > ')
 document.write('    <tr> ')
