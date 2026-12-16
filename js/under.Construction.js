@@ -27,7 +27,7 @@ let img3UC = document.createElement("img");    // Create the element
 
 let progressUCp = document.createElement("progress"); // <progress  style="width: 50%;"></progress>
     progressUCp.setAttribute("style","width: 100%; height: 9px; display: block; ");
-    progressUCp.setAttribute("value","60");
+    progressUCp.setAttribute("value","75");
     progressUCp.setAttribute("max","100");
     tdUC.appendChild(progressUCp);  // How to use the same image instead of duplicating code
 

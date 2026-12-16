@@ -14,9 +14,11 @@ let pSite = document.createElement("p");
     pSite.append('\u00A9', yyyy, ' ', linkChiefO);
     document.body.appendChild(pSite);
 
+/*
 let linkChiefOlocalhost = document.createElement('a');
  // pSite.setAttribute("style","text-align:right;");
     linkChiefOlocalhost.href = 'http://localhost:8020';
     linkChiefOlocalhost.textContent = 'localhost:8020';
     document.body.appendChild(linkChiefOlocalhost);
     pSite.append(' (', linkChiefOlocalhost, ')');
+ */
