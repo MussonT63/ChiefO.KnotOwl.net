@@ -9,7 +9,7 @@ let trUC = document.createElement("tr");
 
 let tdUC = document.createElement("td");       // Create the element
     tdUC.setAttribute("style"," text-align: center; color: red; font-size: 200%; padding: 0px 9px; "); // Style it
-    tdUC.append('Under Construction');         // Include the text
+    tdUC.append('Format Under Construction');         // Include the text
     //document.body.appendChild(tdUC);           // Add it to the page
     trUC.appendChild(tdUC);                      // make td a child of tr
 
@@ -31,9 +31,11 @@ let progressUCp = document.createElement("progress"); // <progress  style="width
     progressUCp.setAttribute("max","100");
     tdUC.appendChild(progressUCp);  // How to use the same image instead of duplicating code
 
+/* // would like to put this cylon above the words.. // would like to put this cylon above the words..
 let progressUC = document.createElement("progress"); // <progress  style="width: 50%;"></progress>
     progressUC.setAttribute("style","width: 100%; height: 9px; display: block; ");
     tdUC.appendChild(progressUC);  // How to use the same image instead of duplicating code
+ */
 
 /* // html in js new way
 document.write('  <table style="margin-left: auto; margin-right: auto; border-collapse: collapse; border: 2px solid red; white-space: nowrap;" > ')
