@@ -8,7 +8,7 @@ let linkBecomeMBC = document.createElement('a');
     linkBecomeMBC.textContent = 'Become a MBC';
     document.body.appendChild(linkBecomeMBC);
 let linkCheckStatus = document.createElement('a');
-    linkCheckStatus.href = './HowToCheckYourMBCStatus.html';
+    linkCheckStatus.href = './HowToCheckYourMBCstatus.html';
     linkCheckStatus.textContent = 'Check your MBC Status';
     document.body.appendChild(linkCheckStatus);
 let linkMBRequirements = document.createElement('a');
