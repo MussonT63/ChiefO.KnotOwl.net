@@ -1,3 +1,4 @@
+ /*
 // new way with centered table
 let tableUC = document.createElement("table"); // Create the element
     tableUC.setAttribute("style","width: 300px; margin-left: auto; margin-right: auto; border-collapse: collapse; border: 2px solid red; white-space: nowrap; "); // Style it
@@ -30,6 +31,14 @@ let progressUCp = document.createElement("progress"); // <progress  style="width
     progressUCp.setAttribute("value","90");
     progressUCp.setAttribute("max","100");
     tdUC.appendChild(progressUCp);  // How to use the same image instead of duplicating code
+ */
+
+
+
+
+
+
+ /* ======================================================================== */
 
 /* // would like to put this cylon above the words.. // would like to put this cylon above the words..
 let progressUC = document.createElement("progress"); // <progress  style="width: 50%;"></progress>
