@@ -125,7 +125,7 @@ $htmlTop = @"
 "$htmlTop" | Out-File -FilePath $OutputDataFile_UnitData
 
 # CubScout Table start
-"  <br>" | Out-File -Append -FilePath $OutputDataFile_UnitData
+# "  <br>" | Out-File -Append -FilePath $OutputDataFile_UnitData
 "  <table>" | Out-File -Append -FilePath $OutputDataFile_UnitData
 "    <caption>Year to Date ( $CSReportDate ) Reported Advancements<br>for Cub Scout Packs</caption>" | Out-File -Append -FilePath $OutputDataFile_UnitData
 "    <tr><td>Unit<td>Lion<td>Tiger<td>Bobcat<td>Wolf<td>Bear<td>Webelos<td>Light<td>Total<td>#Youth" | Out-File -Append -FilePath $OutputDataFile_UnitData

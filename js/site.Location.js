@@ -1,3 +1,6 @@
+let brFooter = document.createElement("br"); // Create the element
+    document.body.appendChild(brFooter);     // Add it to the page
+
 let hrFooter = document.createElement("hr"); // Create the element
 //  hrFooter.setAttribute("style","border:none;height:2px;background-color:red;"); // Style it
     document.body.appendChild(hrFooter);     // Add it to the page

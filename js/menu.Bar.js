@@ -39,6 +39,7 @@ document.write( "      <script type='text/javascript' src='./menu.Bar.Local.js'>
 document.write( "    </nav>" )
 document.write( "    <script type='text/javascript' src='/js/under.Construction.js'></script>" ) // if exist
 document.write( "  </header>" )
+document.write( "  <br>" )
 
 document.write( "<script type='text/javascript' src='/js/menuFunction.js'></script>" )
 
