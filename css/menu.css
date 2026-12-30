@@ -1,20 +1,17 @@
 /* Basic Reset and Styling */
-* {
+* { /* this is messing things up, how to change? */
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 h1, h2 { text-align: center; }
-
-ul, ol { list-style-type: none; }
+ul, ol { list-style-type: none; } /* this is messing things up, use class */
 .sub-menu {
       text-align: left;
       margin-left: 50%;
       display: none;
 }
 .red { color: red; }
-
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -66,7 +63,7 @@ body { background-color: #bcc6cc; } /* Temporary blue/silver narrow screens whil
 .nav-item { margin: 15px 0; } /* This is the margin around nav-items */
 .sub-item { margin-top: 5px; } /* This is the margin around sub-items */
 /* default (mobile/narrow) settings end */
-/* -------------------------------------------------- */
+
 /* wider screen (desktop/wide) settings start */
 @media screen and (min-width: 600px) { /* ie, wider than this get's these settings */
   .nav-menu {
@@ -80,7 +77,4 @@ body { background-color: #bcc6cc; } /* Temporary blue/silver narrow screens whil
 }
 /* wider screen (desktop/wide) settings end */
 
-
-/* @media only screen and (max-width: 600px) { */
-@media only screen and (min-width: 600px) {
-}
+@media only screen and (min-width: 600px) { } /* (max- */
