@@ -1,0 +1,35 @@
+<meta http-equiv=refresh content=3;>
+
+<style>
+/* .container { display: flex; flex-wrap: wrap; gap: 20px; /* Space between items }*/ 
+.container {
+  display: grid;
+  /* Creates as many columns as fit, each at least 250px wide */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+
+.box {
+  /* Grow to fill space, shrink if needed, and stack if narrower than 300px */
+  flex: 1 1 200px; 
+}
+ .box {
+    border: 2px solid #333333;
+    border: 2px solid green;
+    padding: 16px; /* Adds space between your text and the line */
+  }
+</style>
+ Eagle Gallary!
+
+<div class="container">
+  <div class="box">Item 1</div>
+  <div class="box">Item 2</div>
+  <div class="box">Item 3</div>
+  <div class="box">Item 4</div>
+  <div class="box">Item 5</div>
+  <div class="box">Item 6</div>
+</div>
+
+
+<pre>
